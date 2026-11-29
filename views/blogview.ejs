@@ -12,7 +12,7 @@
         left: 0;
         width: 100vw;
         height: 100vh;
-        background-image: <%= blogData.imageName
+        background-image: <%- blogData.imageName
           ? `url("/images/blog/backgrounds/${blogData.imageName}.svg")`
           : 'none' %>;
         background-size: <%= blogData.fillStyle || 'cover' %>;
